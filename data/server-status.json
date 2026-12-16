@@ -1,165 +1,165 @@
 {
- "checked": "2026-12-16T02:24:45+00:00",
+ "checked": "2026-12-16T17:20:00+00:00",
  "servers": {
   "bnet-cc-us": {
-   "error": "timed out",
-   "last_online": "2026-12-15T01:57:57+00:00",
-   "online": false,
-   "since": "2026-12-16T02:24:45+00:00"
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 128,
+   "online": true,
+   "since": "2026-12-16T17:20:00+00:00"
   },
   "bnetdocs-0": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 34,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 110,
    "online": true,
    "since": "2026-12-12T22:19:08+00:00"
   },
   "bnetdocs-105": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 98,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 46,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-106": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 108,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 54,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-107": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 140,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 83,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-109": {
-   "error": "[Errno 113] No route to host",
-   "last_online": "2026-12-15T01:57:57+00:00",
-   "online": false,
-   "since": "2026-12-16T02:24:45+00:00"
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 226,
+   "online": true,
+   "since": "2026-12-16T17:20:00+00:00"
   },
   "bnetdocs-110": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 99,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 135,
    "online": true,
    "since": "2026-11-29T15:38:37+00:00"
   },
   "bnetdocs-111": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 194,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 150,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-112": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 406,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 804,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-131": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 38,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 202,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-19": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 33,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 132,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-2": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 33,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 111,
    "online": true,
    "since": "2026-12-12T22:19:08+00:00"
   },
   "bnetdocs-3": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 167,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 132,
    "online": true,
    "since": "2026-12-12T22:19:08+00:00"
   },
   "bnetdocs-4": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 161,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 257,
    "online": true,
    "since": "2026-12-12T22:19:08+00:00"
   },
   "bnetdocs-40": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 64,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 166,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-59": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 40,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 65,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-61": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 141,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 219,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-63": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 131,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 257,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-65": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 34,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 121,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-74": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 228,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 537,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-75": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 78,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 255,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-77": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 78,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 235,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-78": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 111,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 224,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-79": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 112,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 240,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "bnetdocs-97": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 75,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 84,
    "online": true,
    "since": "2026-09-16T20:58:42+00:00"
   },
   "war-pianka-io": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 198,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 215,
    "online": true,
    "since": "2026-11-11T14:28:45+00:00"
   },
   "war2-ru": {
-   "last_online": "2026-12-16T02:24:45+00:00",
-   "latency_ms": 297,
+   "last_online": "2026-12-16T17:20:00+00:00",
+   "latency_ms": 316,
    "online": true,
    "since": "2026-09-16T21:28:09+00:00"
   }
